@@ -1,7 +1,7 @@
 {
   "asOf": {
-    "display": "2026/11/28 12:03",
-    "iso": "2026-11-28T04:03:08.150Z"
+    "display": "2026/11/29 11:07",
+    "iso": "2026-11-29T03:07:53.954Z"
   },
   "brief": {
     "title": "每日公开数据已更新，先看大A、人民币基金和国内平台",
@@ -66,18 +66,18 @@
     {
       "label": "Bitcoin",
       "shortLabel": "BTC",
-      "value": 59977,
+      "value": 59360,
       "unit": "",
-      "score": 40.887525316771786,
-      "note": "CoinGecko 24h -2.28%."
+      "score": 46.31863424843189,
+      "note": "CoinGecko 24h -0.92%."
     },
     {
       "label": "Ethereum",
       "shortLabel": "ETH",
-      "value": 1664.4,
+      "value": 1646.23,
       "unit": "",
-      "score": 35.32886245306457,
-      "note": "CoinGecko 24h -3.67%."
+      "score": 46.11103719137805,
+      "note": "CoinGecko 24h -0.97%."
     },
     {
       "label": "CPI YoY",
@@ -162,16 +162,16 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
     },
     {
-      "title": "Investor Bulletin: How to Open a Brokerage Account",
+      "title": "World Investor Week 2026 – Investor Bulletin",
       "category": "Regulation",
       "impact": "纳入每日新闻队列，作为事实输入而非直接交易信号。",
-      "url": "http://www.sec.gov/investor/alerts/ib_openbrokerageaccount.htm"
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/world-investor-week-2026-investor-bulletin"
     },
     {
-      "title": "Investor Bulletin: How Fees and Expenses Affect Your Investment Portfolio",
+      "title": "Scammers Using SEC Exempt Reporting Adviser (ERA) Filings to Look Legitimate – Investor Alert",
       "category": "Regulation",
-      "impact": "纳入每日新闻队列，作为事实输入而非直接交易信号。",
-      "url": "http://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+      "impact": "投资者保护信息提示需要先验证平台、人员资质和资金流向。",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/ERA-filing-scams"
     },
     {
       "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
@@ -186,16 +186,16 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail"
     },
     {
-      "title": "World Investor Week 2026 – Investor Bulletin",
+      "title": "Investor Bulletin: How to Open a Brokerage Account",
       "category": "Regulation",
       "impact": "纳入每日新闻队列，作为事实输入而非直接交易信号。",
-      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/world-investor-week-2026-investor-bulletin"
+      "url": "http://www.sec.gov/investor/alerts/ib_openbrokerageaccount.htm"
     },
     {
-      "title": "Scammers Using SEC Exempt Reporting Adviser (ERA) Filings to Look Legitimate – Investor Alert",
+      "title": "Investor Bulletin: How Fees and Expenses Affect Your Investment Portfolio",
       "category": "Regulation",
-      "impact": "投资者保护信息提示需要先验证平台、人员资质和资金流向。",
-      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/ERA-filing-scams"
+      "impact": "纳入每日新闻队列，作为事实输入而非直接交易信号。",
+      "url": "http://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
     },
     {
       "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
@@ -481,12 +481,6 @@
   ],
   "beginnerLessons": [
     {
-      "title": "债券基金也会亏",
-      "plain": "债券基金不是存款。利率上升时，长久期债券基金价格可能下跌。",
-      "example": "短债通常波动较低，长债对利率更敏感；TLT 这类长债 ETF 波动可能很大。",
-      "todayCheck": "看到债券基金前，先看久期、信用质量和你是否能承受净值波动。"
-    },
-    {
       "title": "定投解决不了所有问题",
       "plain": "定投可以降低择时压力，但如果买错资产、仓位过大或期限太短，仍然可能亏钱。",
       "example": "长期宽基定投和短线追热点基金不是一回事。",
@@ -497,6 +491,12 @@
       "plain": "同样跟踪一个指数，费用越低，长期留下来的收益通常越多。",
       "example": "指数基金常见费用率差异看起来只有零点几，但十年二十年会拉开差距。",
       "todayCheck": "同类基金先比较费用率、规模、流动性、跟踪误差。"
+    },
+    {
+      "title": "不要跟着别人实盘无脑买",
+      "plain": "雪球、蛋卷、且慢等平台上的公开组合和实盘通常有延迟，而且对方的资金量、期限和风险承受力都与你不同。",
+      "example": "看到大佬买入某个行业基金，先问它在组合里承担什么角色，而不是照着买。",
+      "todayCheck": "看公开实盘只问：这个方向说明了什么？能不能用宽基、分批或低风险方式表达？"
     }
   ],
   "forecasts": {
@@ -963,7 +963,7 @@
           "杨思亮",
           "何一铖"
         ],
-        "managerSummary": "张坤 · 14年又64天",
+        "managerSummary": "张坤 · 14年又65天",
         "fundSize": "293.07亿(3只基金)",
         "returns": {
           "oneMonth": "-0.17",
@@ -1020,7 +1020,7 @@
         "managerNames": [
           "朱少醒"
         ],
-        "managerSummary": "朱少醒 · 21年又17天",
+        "managerSummary": "朱少醒 · 21年又18天",
         "fundSize": "167.78亿(3只基金)",
         "returns": {
           "oneMonth": "-3.6",
@@ -1078,7 +1078,7 @@
           "葛兰",
           "赵磊"
         ],
-        "managerSummary": "葛兰 · 11年又146天",
+        "managerSummary": "葛兰 · 11年又147天",
         "fundSize": "332.67亿(4只基金)",
         "returns": {
           "oneMonth": "6.44",
@@ -1136,7 +1136,7 @@
           "刘彦春",
           "农冰立"
         ],
-        "managerSummary": "刘彦春 · 17年又215天",
+        "managerSummary": "刘彦春 · 17年又216天",
         "fundSize": "218.81亿(11只基金)",
         "returns": {
           "oneMonth": "4.85",
@@ -1193,7 +1193,7 @@
         "managerNames": [
           "谢治宇"
         ],
-        "managerSummary": "谢治宇 · 13年又306天",
+        "managerSummary": "谢治宇 · 13年又307天",
         "fundSize": "302.67亿(5只基金)",
         "returns": {
           "oneMonth": "2.37",
