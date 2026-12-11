@@ -1,11 +1,11 @@
 {
   "asOf": {
-    "display": "2026/12/10 18:35",
-    "iso": "2026-12-10T10:35:26.619Z"
+    "display": "2026/12/11 19:39",
+    "iso": "2026-12-11T11:39:15.644Z"
   },
   "brief": {
     "title": "每日公开数据已更新，先看大A、人民币基金和国内平台",
-    "summary": "A 股快照：上证 3634.93（-0.13%），沪深300 -0.49%；偏震荡，别用一天涨跌判断趋势 海外外部变量：10 年期美债约 4.92%。 本页面只输出公开信息整理、学习框架和非个性化行动清单。",
+    "summary": "A 股快照：上证 3629.10（-0.65%），沪深300 -0.68%；偏震荡，别用一天涨跌判断趋势 海外外部变量：10 年期美债约 4.93%。 本页面只输出公开信息整理、学习框架和非个性化行动清单。",
     "confidence": "中等",
     "tags": [
       "大A优先",
@@ -34,10 +34,10 @@
     {
       "label": "3M Treasury",
       "shortLabel": "3M",
-      "value": 4.38,
+      "value": 4.36,
       "unit": "%",
-      "score": 70.08,
-      "note": "U.S. Treasury latest 2026-12-09."
+      "score": 69.76,
+      "note": "U.S. Treasury latest 2026-12-10."
     },
     {
       "label": "2Y Treasury",
@@ -45,39 +45,39 @@
       "value": 4.78,
       "unit": "%",
       "score": 76.48,
-      "note": "U.S. Treasury latest 2026-12-09."
+      "note": "U.S. Treasury latest 2026-12-10."
     },
     {
       "label": "10Y Treasury",
       "shortLabel": "10Y",
-      "value": 4.92,
+      "value": 4.93,
       "unit": "%",
-      "score": 78.72,
-      "note": "U.S. Treasury latest 2026-12-09."
+      "score": 78.88,
+      "note": "U.S. Treasury latest 2026-12-10."
     },
     {
       "label": "30Y Treasury",
       "shortLabel": "30Y",
-      "value": 5.31,
+      "value": 5.3,
       "unit": "%",
-      "score": 84.96,
-      "note": "U.S. Treasury latest 2026-12-09."
+      "score": 84.8,
+      "note": "U.S. Treasury latest 2026-12-10."
     },
     {
       "label": "Bitcoin",
       "shortLabel": "BTC",
-      "value": 47864,
+      "value": 46893,
       "unit": "",
-      "score": 43.04186290267924,
-      "note": "CoinGecko 24h -1.74%."
+      "score": 39.2868247701075,
+      "note": "CoinGecko 24h -2.68%."
     },
     {
       "label": "Ethereum",
       "shortLabel": "ETH",
-      "value": 1464.63,
+      "value": 1458.7,
       "unit": "",
-      "score": 55.03522320473989,
-      "note": "CoinGecko 24h 1.26%."
+      "score": 46.596661022063884,
+      "note": "CoinGecko 24h -0.85%."
     },
     {
       "label": "CPI YoY",
@@ -174,6 +174,12 @@
       "url": "http://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
     },
     {
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "category": "Regulation",
+      "impact": "纳入每日新闻队列，作为事实输入而非直接交易信号。",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+    },
+    {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "category": "Regulation",
       "impact": "数字资产监管变化会影响交易合规、托管风险和主题资产情绪。",
@@ -202,12 +208,6 @@
       "category": "Regulation",
       "impact": "投资者保护信息提示需要先验证平台、人员资质和资金流向。",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
-    },
-    {
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "category": "Regulation",
-      "impact": "投资者保护信息提示需要先验证平台、人员资质和资金流向。",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
     }
   ],
   "calendar": [
@@ -468,7 +468,7 @@
     },
     {
       "source": "Eastmoney A-share indices",
-      "status": "failed (fetch failed)"
+      "status": "ok"
     },
     {
       "source": "Eastmoney China fund public holdings",
@@ -481,12 +481,6 @@
   ],
   "beginnerLessons": [
     {
-      "title": "新手先分清三笔钱",
-      "plain": "短期要用的钱不应该放进高波动资产；长期不用的钱才适合承受股票基金波动。",
-      "example": "房租、生活费和 3-12 个月应急金先放现金桶；5 年以上长期资金再考虑权益基金。",
-      "todayCheck": "先写下：我这笔钱什么时候要用？如果亏 20% 会不会影响生活？"
-    },
-    {
       "title": "宽基基金适合做核心仓",
       "plain": "宽基基金买的是一整个市场或一大批公司，不押单一公司，适合新手做长期学习对象。",
       "example": "国内常见观察样例包括沪深300 ETF、中证A500 ETF、中证500 ETF；海外可以把 VOO/SPY 当外部学习样本。",
@@ -497,6 +491,12 @@
       "plain": "债券基金不是存款。利率上升时，长久期债券基金价格可能下跌。",
       "example": "短债通常波动较低，长债对利率更敏感；TLT 这类长债 ETF 波动可能很大。",
       "todayCheck": "看到债券基金前，先看久期、信用质量和你是否能承受净值波动。"
+    },
+    {
+      "title": "定投解决不了所有问题",
+      "plain": "定投可以降低择时压力，但如果买错资产、仓位过大或期限太短，仍然可能亏钱。",
+      "example": "长期宽基定投和短线追热点基金不是一回事。",
+      "todayCheck": "定投前先设上限：每月多少钱、投多久、什么条件下停止复盘。"
     }
   ],
   "forecasts": {
@@ -506,12 +506,12 @@
       "confidence": "中等偏低",
       "thesis": "如果大盘指数上涨但成交和行业扩散不足，短线更像情绪修复，不等于趋势确认。",
       "watch": [
-        "上证指数是否站稳 3635 附近",
-        "沪深300涨跌幅 -0.49%，观察核心资产是否跟上",
+        "上证指数是否站稳 3629 附近",
+        "沪深300涨跌幅 -0.68%，观察核心资产是否跟上",
         "外部变量：2026-06-03 ISM Services PMI",
-        "上证指数 3634.93，明日看是否能守住关键整数位",
-        "沪深300今日涨跌 -0.49%，看核心资产是否同步",
-        "外部变量：10 年期美债约 4.92%"
+        "上证指数 3629.10，明日看是否能守住关键整数位",
+        "沪深300今日涨跌 -0.68%，看核心资产是否同步",
+        "外部变量：10 年期美债约 4.93%"
       ],
       "noviceMove": "新手明日只适合观察或小额分批，不因单日红绿改变长期仓位。"
     },
@@ -537,7 +537,7 @@
       "watch": [
         "现金桶：货币基金、短债或现金管理工具先覆盖 3-12 个月必要支出",
         "核心仓：沪深300、中证A500、中证500、红利等宽基/风格基金分批观察",
-        "卫星仓：科技、医药、港股、纳指 QDII 等先设仓位上限"
+        "高波动资产偏弱，主题基金和加密相关资产不宜做核心仓"
       ],
       "noviceMove": "没有投资计划书之前，先不做大额一次性买入；任何基金例子都要先看风险等级、费率、回撤和持有期限。"
     }
@@ -554,7 +554,7 @@
       "suitableFor": "3-12 个月内可能要用的钱、应急金、暂时不想承受股票波动的资金。",
       "buyGuidance": "新手先把现金桶补足，再考虑风险资产；货币基金和短债收益会随市场利率变化。",
       "risk": "不是银行存款；仍有流动性、信用、净值波动和再投资风险。",
-      "currentRead": "当前 10 年期美债约 4.92%，债券和成长资产都要看利率变化。"
+      "currentRead": "当前 10 年期美债约 4.93%，债券和成长资产都要看利率变化。"
     },
     {
       "bucket": "A股宽基核心",
@@ -645,7 +645,7 @@
       "suitableFor": "不想全仓股票、需要组合稳定性的投资者。",
       "buyGuidance": "利率仍高时优先看久期；不理解久期前别重仓长债。",
       "risk": "利率上升会压低债券基金净值，信用风险也会影响价格。",
-      "currentRead": "当前 10 年期美债约 4.92%，债券和成长资产都要看利率变化。"
+      "currentRead": "当前 10 年期美债约 4.93%，债券和成长资产都要看利率变化。"
     },
     {
       "bucket": "黄金/抗通胀观察",
@@ -854,73 +854,73 @@
     {
       "label": "上证指数",
       "shortLabel": "上证",
-      "value": 3634.93,
+      "value": 3629.1,
       "unit": "",
-      "changePct": -0.13,
-      "change": -4.66,
-      "turnoverCny": 665873371951.2,
-      "score": 48.44,
-      "note": "东方财富快照，涨跌幅 -0.13%。",
+      "changePct": -0.65,
+      "change": -23.61,
+      "turnoverCny": 851878483470.5,
+      "score": 42.2,
+      "note": "东方财富快照，涨跌幅 -0.65%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     },
     {
       "label": "深证成指",
       "shortLabel": "深成",
-      "value": 10671.95,
+      "value": 10684.36,
       "unit": "",
-      "changePct": -0.89,
-      "change": -96.23,
-      "turnoverCny": 714837293793.5756,
-      "score": 39.32,
-      "note": "东方财富快照，涨跌幅 -0.89%。",
+      "changePct": -1.03,
+      "change": -110.74,
+      "turnoverCny": 862334786078.6396,
+      "score": 37.64,
+      "note": "东方财富快照，涨跌幅 -1.03%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     },
     {
       "label": "创业板指",
       "shortLabel": "创业板",
-      "value": 2305.51,
+      "value": 2316.96,
       "unit": "",
-      "changePct": -1.3,
-      "change": -30.33,
-      "turnoverCny": 315382151201.47,
-      "score": 34.4,
-      "note": "东方财富快照，涨跌幅 -1.30%。",
+      "changePct": -0.96,
+      "change": -22.35,
+      "turnoverCny": 391944805816.04,
+      "score": 38.480000000000004,
+      "note": "东方财富快照，涨跌幅 -0.96%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     },
     {
       "label": "沪深300",
       "shortLabel": "沪深300",
-      "value": 3994.32,
+      "value": 3989.75,
       "unit": "",
-      "changePct": -0.49,
-      "change": -19.52,
-      "turnoverCny": 350711089721.9,
-      "score": 44.12,
-      "note": "东方财富快照，涨跌幅 -0.49%。",
+      "changePct": -0.68,
+      "change": -27.2,
+      "turnoverCny": 469911555007.8,
+      "score": 41.84,
+      "note": "东方财富快照，涨跌幅 -0.68%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     },
     {
       "label": "中证500",
       "shortLabel": "中证500",
-      "value": 6497.59,
+      "value": 6486.88,
       "unit": "",
-      "changePct": -0.4,
-      "change": -25.8,
-      "turnoverCny": 255614701470.8,
-      "score": 45.2,
-      "note": "东方财富快照，涨跌幅 -0.40%。",
+      "changePct": -1.14,
+      "change": -74.57,
+      "turnoverCny": 336650518647.4,
+      "score": 36.32,
+      "note": "东方财富快照，涨跌幅 -1.14%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     },
     {
       "label": "科创50",
       "shortLabel": "科创50",
-      "value": 1380.08,
+      "value": 1347.97,
       "unit": "",
-      "changePct": 1.02,
-      "change": 13.92,
-      "turnoverCny": 97210494615,
-      "score": 62.24,
-      "note": "东方财富快照，涨跌幅 1.02%。",
+      "changePct": -2.82,
+      "change": -39.17,
+      "turnoverCny": 134881270009.4,
+      "score": 16.160000000000004,
+      "note": "东方财富快照，涨跌幅 -2.82%。",
       "sourceUrl": "https://quote.eastmoney.com/center/gridlist.html#index_sh"
     }
   ],
@@ -931,8 +931,8 @@
       "confidence": "中等偏低",
       "thesis": "如果大盘指数上涨但成交和行业扩散不足，短线更像情绪修复，不等于趋势确认。",
       "watch": [
-        "上证指数是否站稳 3635 附近",
-        "沪深300涨跌幅 -0.49%，观察核心资产是否跟上",
+        "上证指数是否站稳 3629 附近",
+        "沪深300涨跌幅 -0.68%，观察核心资产是否跟上",
         "外部变量：2026-06-03 ISM Services PMI"
       ],
       "noviceMove": "新手明日不要追单日强势行业，先确认自己是做长期配置还是短线交易。"
@@ -963,51 +963,51 @@
           "杨思亮",
           "何一铖"
         ],
-        "managerSummary": "张坤 · 14年又76天",
+        "managerSummary": "张坤 · 14年又77天",
         "fundSize": "293.07亿(6只基金)",
         "returns": {
-          "oneMonth": "-1.69",
-          "threeMonth": "-8.61",
-          "sixMonth": "-11.51",
-          "oneYear": "-27.61"
+          "oneMonth": "-0.68",
+          "threeMonth": "-6.95",
+          "sixMonth": "-10.73",
+          "oneYear": "-27.2"
         },
         "stockPosition": 95,
         "holdings": [
           {
             "code": "600519",
             "name": "贵州茅台",
-            "changePct": 0.17,
-            "price": 1525.52
+            "changePct": 1.08,
+            "price": 1542
           },
           {
             "code": "00883",
             "name": "中国海洋石油",
-            "changePct": -0.19,
-            "price": 21.48
+            "changePct": -2.05,
+            "price": 21.04
           },
           {
             "code": "00700",
             "name": "腾讯控股",
-            "changePct": 0.52,
-            "price": 349.4
+            "changePct": -0.63,
+            "price": 347.2
           },
           {
             "code": "09987",
             "name": "百胜中国",
-            "changePct": 0.49,
-            "price": 413.6
+            "changePct": -0.87,
+            "price": 410
           },
           {
             "code": "000568",
             "name": "泸州老窖",
-            "changePct": 4.65,
-            "price": 92.35
+            "changePct": -1.84,
+            "price": 90.65
           },
           {
             "code": "09988",
             "name": "阿里巴巴-W",
-            "changePct": -0.58,
-            "price": 85.3
+            "changePct": -1.06,
+            "price": 84.4
           }
         ],
         "lesson": "张坤代表性产品之一，适合学习高集中度消费和港股配置的波动。",
@@ -1020,51 +1020,51 @@
         "managerNames": [
           "朱少醒"
         ],
-        "managerSummary": "朱少醒 · 21年又29天",
+        "managerSummary": "朱少醒 · 21年又30天",
         "fundSize": "167.78亿(4只基金)",
         "returns": {
-          "oneMonth": "-2.7",
-          "threeMonth": "-17.49",
-          "sixMonth": "-20.09",
-          "oneYear": "-12.23"
+          "oneMonth": "-1.93",
+          "threeMonth": "-16.18",
+          "sixMonth": "-18.13",
+          "oneYear": "-11.98"
         },
         "stockPosition": 76.74,
         "holdings": [
           {
             "code": "002142",
             "name": "宁波银行",
-            "changePct": 0.62,
-            "price": 35.44
+            "changePct": 0.11,
+            "price": 35.48
           },
           {
             "code": "002353",
             "name": "杰瑞股份",
-            "changePct": 1.71,
-            "price": 74.4
+            "changePct": -2.92,
+            "price": 72.23
           },
           {
             "code": "300308",
             "name": "中际旭创",
-            "changePct": 2.23,
-            "price": 413.55
+            "changePct": 0.77,
+            "price": 416.75
           },
           {
             "code": "603129",
             "name": "春风动力",
-            "changePct": -0.36,
-            "price": 306.9
+            "changePct": 1.4,
+            "price": 311.2
           },
           {
             "code": "688266",
             "name": "泽璟制药-U",
-            "changePct": 2.81,
-            "price": 80.25
+            "changePct": -1.56,
+            "price": 79
           },
           {
             "code": "688548",
             "name": "广钢气体",
-            "changePct": 2.09,
-            "price": 23.01
+            "changePct": -3.74,
+            "price": 22.15
           }
         ],
         "lesson": "朱少醒长期管理产品，适合学习长期主动基金和风格稳定性。",
@@ -1078,51 +1078,51 @@
           "葛兰",
           "赵磊"
         ],
-        "managerSummary": "葛兰 · 11年又158天",
+        "managerSummary": "葛兰 · 11年又159天",
         "fundSize": "332.67亿(5只基金)",
         "returns": {
-          "oneMonth": "-3.21",
-          "threeMonth": "-3.84",
-          "sixMonth": "22.76",
-          "oneYear": "-0.4"
+          "oneMonth": "-2.47",
+          "threeMonth": "-2.19",
+          "sixMonth": "20.94",
+          "oneYear": "0.16"
         },
-        "stockPosition": 92.89,
+        "stockPosition": 98.55,
         "holdings": [
           {
             "code": "603259",
             "name": "药明康德",
-            "changePct": -1.66,
-            "price": 147.18
+            "changePct": 0.64,
+            "price": 148.12
           },
           {
             "code": "300759",
             "name": "康龙化成",
-            "changePct": 0.78,
-            "price": 44.95
+            "changePct": -2.38,
+            "price": 43.88
           },
           {
             "code": "002821",
             "name": "凯莱英",
-            "changePct": 0.38,
-            "price": 144.14
+            "changePct": -2.18,
+            "price": 141
           },
           {
             "code": "002422",
             "name": "科伦药业",
-            "changePct": 3.07,
-            "price": 46.33
+            "changePct": -2.12,
+            "price": 45.35
           },
           {
             "code": "600276",
             "name": "恒瑞医药",
-            "changePct": 0.06,
-            "price": 48.78
+            "changePct": -0.27,
+            "price": 48.65
           },
           {
             "code": "688506",
             "name": "百利天恒",
-            "changePct": -1.88,
-            "price": 261
+            "changePct": 0.57,
+            "price": 262.5
           }
         ],
         "lesson": "葛兰代表性医药基金，适合学习主题基金的高波动和行业周期。",
@@ -1136,51 +1136,51 @@
           "刘彦春",
           "农冰立"
         ],
-        "managerSummary": "刘彦春 · 17年又227天",
+        "managerSummary": "刘彦春 · 17年又228天",
         "fundSize": "218.81亿(13只基金)",
         "returns": {
-          "oneMonth": "0.57",
-          "threeMonth": "2.78",
-          "sixMonth": "10.28",
-          "oneYear": "-6.87"
+          "oneMonth": "1.65",
+          "threeMonth": "4.51",
+          "sixMonth": "10.12",
+          "oneYear": "-6.54"
         },
         "stockPosition": 79.47,
         "holdings": [
           {
             "code": "603259",
             "name": "药明康德",
-            "changePct": -1.66,
-            "price": 147.18
+            "changePct": 0.64,
+            "price": 148.12
           },
           {
             "code": "600519",
             "name": "贵州茅台",
-            "changePct": 0.17,
-            "price": 1525.52
+            "changePct": 1.08,
+            "price": 1542
           },
           {
             "code": "000333",
             "name": "美的集团",
-            "changePct": 0.19,
-            "price": 92.78
+            "changePct": 0.57,
+            "price": 93.31
           },
           {
             "code": "002311",
             "name": "海大集团",
-            "changePct": 1.21,
-            "price": 50.9
+            "changePct": -0.43,
+            "price": 50.68
           },
           {
             "code": "603899",
             "name": "晨光股份",
-            "changePct": 2.69,
-            "price": 24.42
+            "changePct": 2.21,
+            "price": 24.96
           },
           {
             "code": "000596",
             "name": "古井贡酒",
-            "changePct": 3.68,
-            "price": 118.41
+            "changePct": -4.19,
+            "price": 113.45
           }
         ],
         "lesson": "刘彦春代表性产品，适合观察消费成长风格的回撤和修复。",
@@ -1193,51 +1193,51 @@
         "managerNames": [
           "谢治宇"
         ],
-        "managerSummary": "谢治宇 · 13年又318天",
+        "managerSummary": "谢治宇 · 13年又319天",
         "fundSize": "302.67亿(7只基金)",
         "returns": {
-          "oneMonth": "-0.62",
-          "threeMonth": "-13.11",
-          "sixMonth": "-20.62",
-          "oneYear": "-5.06"
+          "oneMonth": "-1.48",
+          "threeMonth": "-11.66",
+          "sixMonth": "-19.66",
+          "oneYear": "-4.57"
         },
-        "stockPosition": 95.09,
+        "stockPosition": 93.4,
         "holdings": [
           {
             "code": "688249",
             "name": "晶合集成",
-            "changePct": 0.42,
-            "price": 28.94
+            "changePct": -3.59,
+            "price": 27.9
           },
           {
             "code": "002475",
             "name": "立讯精密",
-            "changePct": -1.15,
-            "price": 45.66
+            "changePct": -1.99,
+            "price": 44.75
           },
           {
             "code": "688099",
             "name": "晶晨股份",
-            "changePct": -0.83,
-            "price": 85.68
+            "changePct": 1.46,
+            "price": 86.93
           },
           {
             "code": "300347",
             "name": "泰格医药",
-            "changePct": 1.02,
-            "price": 41.75
+            "changePct": -2.56,
+            "price": 40.68
           },
           {
             "code": "603259",
             "name": "药明康德",
-            "changePct": -1.66,
-            "price": 147.18
+            "changePct": 0.64,
+            "price": 148.12
           },
           {
             "code": "002156",
             "name": "通富微电",
-            "changePct": 3.03,
-            "price": 44.86
+            "changePct": -4.88,
+            "price": 42.67
           }
         ],
         "lesson": "兴全合润适合观察均衡成长型主动基金的持仓变化。",
