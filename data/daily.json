@@ -1,7 +1,7 @@
 {
   "asOf": {
-    "display": "2026/12/31 10:52",
-    "iso": "2026-12-31T02:52:49.561Z"
+    "display": "2027/01/01 10:59",
+    "iso": "2027-01-01T02:59:49.921Z"
   },
   "brief": {
     "title": "每日公开数据已更新，先看大A、人民币基金和国内平台",
@@ -37,7 +37,7 @@
       "value": 4.46,
       "unit": "%",
       "score": 71.36,
-      "note": "U.S. Treasury latest 2026-12-30."
+      "note": "FRED DGS3MO latest 2026-12-30."
     },
     {
       "label": "2Y Treasury",
@@ -45,7 +45,7 @@
       "value": 4.83,
       "unit": "%",
       "score": 77.28,
-      "note": "U.S. Treasury latest 2026-12-30."
+      "note": "FRED DGS2 latest 2026-12-30."
     },
     {
       "label": "10Y Treasury",
@@ -53,7 +53,7 @@
       "value": 5.06,
       "unit": "%",
       "score": 80.96,
-      "note": "U.S. Treasury latest 2026-12-30."
+      "note": "FRED DGS10 latest 2026-12-30."
     },
     {
       "label": "30Y Treasury",
@@ -61,23 +61,23 @@
       "value": 5.47,
       "unit": "%",
       "score": 87.52,
-      "note": "U.S. Treasury latest 2026-12-30."
+      "note": "FRED DGS30 latest 2026-12-30."
     },
     {
       "label": "Bitcoin",
       "shortLabel": "BTC",
-      "value": 50917,
+      "value": 49269,
       "unit": "",
-      "score": 74.31609844986826,
-      "note": "CoinGecko 24h 6.08%."
+      "score": 36.67150241218556,
+      "note": "CoinGecko 24h -3.33%."
     },
     {
       "label": "Ethereum",
       "shortLabel": "ETH",
-      "value": 1648.76,
+      "value": 1591.75,
       "unit": "",
-      "score": 78.4717069765617,
-      "note": "CoinGecko 24h 7.12%."
+      "score": 36.50419022303804,
+      "note": "CoinGecko 24h -3.37%."
     },
     {
       "label": "CPI YoY",
@@ -139,7 +139,7 @@
       "name": "上行情景：盈利和流动性预期改善",
       "probability": "30%",
       "tone": "normal",
-      "path": "宽基资产受益于盈利韧性和资金风险偏好，风险偏好较强。"
+      "path": "宽基资产受益于盈利韧性和资金风险偏好，高波动资产仍需仓位上限。"
     },
     {
       "name": "下行情景：通胀或信用压力再定价",
@@ -456,11 +456,27 @@
     },
     {
       "source": "U.S. Treasury XML",
+      "status": "failed (404 Not Found)"
+    },
+    {
+      "source": "FRED DGS3MO",
+      "status": "ok"
+    },
+    {
+      "source": "FRED DGS2",
+      "status": "ok"
+    },
+    {
+      "source": "FRED DGS10",
+      "status": "ok"
+    },
+    {
+      "source": "FRED DGS30",
       "status": "ok"
     },
     {
       "source": "Stooq ETF CSV",
-      "status": "failed (404 Not Found)"
+      "status": "failed (fetch failed)"
     },
     {
       "source": "CoinGecko crypto",
@@ -468,7 +484,7 @@
     },
     {
       "source": "Eastmoney A-share indices",
-      "status": "ok"
+      "status": "failed (502 Bad Gateway)"
     },
     {
       "source": "Eastmoney China fund public holdings",
@@ -537,7 +553,7 @@
       "watch": [
         "现金桶：货币基金、短债或现金管理工具先覆盖 3-12 个月必要支出",
         "核心仓：沪深300、中证A500、中证500、红利等宽基/风格基金分批观察",
-        "卫星仓：科技、医药、港股、纳指 QDII 等先设仓位上限"
+        "高波动资产偏弱，主题基金和加密相关资产不宜做核心仓"
       ],
       "noviceMove": "没有投资计划书之前，先不做大额一次性买入；任何基金例子都要先看风险等级、费率、回撤和持有期限。"
     }
